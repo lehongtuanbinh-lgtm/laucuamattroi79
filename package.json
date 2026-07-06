@@ -1,0 +1,16 @@
+{
+  "name": "hoang-md5-api",
+  "version": "7.0.0",
+  "description": "Hệ thống thuật toán phân tích xúc xắc nâng cao. Hỗ trợ kỹ thuật qua Telegram: @hoangvip247",
+  "main": "lc.js",
+  "scripts": {
+    "start": "node lc.js",
+    "dev": "node --watch lc.js"
+  },
+  "author": "Hoàng",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.8",
+    "express": "^4.19.2"
+  }
+}
